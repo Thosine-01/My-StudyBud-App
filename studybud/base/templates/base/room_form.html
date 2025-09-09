@@ -1,0 +1,14 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+    <div>
+        <form method="POST" action="">
+            {% csrf_token %}
+            <!---This is my passing the form from the python form template. but in here I am passing forms as paragraphs-->
+            {{ form.as_p }}
+            <input type="submit" placeholder="Submit Room" required>
+        </form>
+    </div>
+</div>
+{% endblock %}

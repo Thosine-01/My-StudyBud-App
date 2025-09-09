@@ -1,0 +1,18 @@
+<div class="activities-grid">
+      
+      <h3 style="color: tomato;">Resent Activities</h3>
+      <hr>
+      <div>
+        {% for message in room_message %}
+        <div>
+          <span><p>@{{message.user}}  {{message.createdDate | timesince}} ago</p></span>
+          <h5 style="color: tomato;">({{message.room}})</h5>
+          <h4>{{message}}</h4>
+          {% if request.user == message.user %}
+             <a href="{% url 'delete-message' message.id %}" style="font-size: 14px;" class="button">Delete</a>
+          {%endif%}
+        </div>
+        <hr>
+        {% endfor %}
+      </div>
+</div>

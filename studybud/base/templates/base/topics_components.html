@@ -1,0 +1,20 @@
+  <div class="Browse_topics">
+    <h3 style="text-align: center; color: tomato; font-size: 24px;">Browse Topics</h3>
+    <hr />
+    <div class="topic">
+      <div class="each_room">
+        <a href="{% url 'home' %}" style="font-size: 20px;">All</a>
+        <small class="count_all">{{topics.all.count}}</small>
+      </div>
+
+
+        <div class="topic">
+      {% for topic in topics %}
+            <div class="each_room">
+                <a href="{% url 'home' %}?q={{topic.name}}" style="font-size: 20px;">{{topic.name}}</a>
+                <small class="count">{{topic.room_set.count}}</small>
+            </div>
+      {% endfor %}
+        </div>
+    </div>
+  </div>

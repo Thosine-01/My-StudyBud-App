@@ -1,0 +1,92 @@
+minute: 3:28:01 -> Creating activity feeds
+- changing the entire layout
+- in the home views we then try to get messages
+- then we loop the messageses on the home template
+        {for activity section i need the user, time, room & body}
+        {you can implement the filter so that one can view messaege based on topic}
+
+
+minute: 3:37:01 -> Making reusable component
+The mission is tht want to use the same actiivity component for each user profile. so i can see ctivities for ech users
+
+minute: 3:44:01 -> Creating a user profile
+-create  view for our profile
+        {
+           - for the profile views, get specific user
+           - get rooms. i maean all rooms ie all the room children of the specific user object [user.room_set.all() -> all the rooms by a user]
+           - Do the same for getting specific user messages and all the topics
+        }
+-Add the new path to the URL note it will have a key
+
+> In the room component, make the username a link that can link user to a user profile
+> I notice that for each templte the data we can work with in the template is dependet on the data pased to the context. also herf practically carries links
+
+
+Day 22
+minute: 3:55:07 -> Static Files
+- Any CSS, JavaScript files are static and Django has a way of configuring this to be rendered dynamically
+- Optimize form.py to not render host and participant. then go to view.py to accomodate the changes
+- Theme Installation
+
+
+Day 25. Django REST FRAMEWORK a look into API
+- the first thing was to create an api folder in the base app. The API folder has some specifiv files like the url, view, __inti__ serializers files
+- Using function based view, I create a view that shows us all our routes to our API
+- The rest framework comes with 
+        {
+                some changes in the way we write our views.
+                working with serializations
+        }
+- process of serialization
+object cannot be converted automatically to jason so there is need for serialization
+- a serialize file take a model or object we want to serialize then turn it to a json object
+- we basically specify the model and fields we want to serialze
+- working with CORS to make sure our API interact well with our frontend
+
+
+
+RECAP ON DJANGO AND HOW TO GO ABOUT BUILDING DJANGO PROJECTS.
+1st things to do is to install and run Django for development use:
+{
+        Creating a virtual environment
+                - python -m venv name
+        Activating the env
+        Installing Django
+                - pip install django
+        Creating  a project in Django
+                - django-admin startproject project_name.
+        Move to the project
+        migrate database
+                -python manage.py migrate
+        Start a Django server
+                -python manage.py runserver
+}
+
+2ndlly is to do some basic set up and configuration to ensure the app work as intended
+{
+        Compactmentalizing our WebApp into component apps
+                -Python manage.py startapp name_of_app
+        Connect the app to the Djando project
+                -go to settings.py and add the app to INSTALLED APPS by input the exact app directory eg [bass.app.BaseConfig]
+                -create a url.py file in the app component then include it to the project url.py file which contian the core url routing [path(), include('base.url')]
+                -If at all there is a template folder then we must let Django project know about our template. In settings file locate TEMPLATE >> DIR [Base_DIR / 'template]
+                -Aside the template in the project directory one should also create template in the app directory. to create this one need to put this template/base. and all that will change is the location in the view
+
+}
+
+Explanation of each files in the app directory:
+{
+        view.py:
+        model.py:
+        url.py:
+        template/base/index.html:
+        admin.py:
+        form.py:
+        app.py:
+}
+
+3rd Step in planning out and starting out a Django Project.
+
+to run migration of model:
+python manage.py makemigrations
+python manage.py migrate

@@ -1,0 +1,21 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+
+<div class="create-room-container">
+    <div>
+        <div class="create-room-header">
+            <a href="{% url 'home' %}" class="back-button">Back</a>
+        </div>
+        <form action="" method="POST" class="create-room-delete">
+            {% csrf_token %}
+            <p>Are you sure you want to delete "{{ room.name }}"</p>
+            <a href="{{ request.META.HTTP_REFERER }}">Go back</a>
+            <input type="submit" value="Confirm" class="delete_btn">
+        </form>
+    </div>
+
+</div>
+
+{% endblock %}

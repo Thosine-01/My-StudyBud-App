@@ -1,0 +1,372 @@
+  *{
+    /*padding: 0;
+    margin: 0;*/
+    box-sizing: border-box;
+  }
+  
+  body {
+    overflow-x: hidden;
+  }
+
+  
+  /*home style */
+  .home_grid {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+    height: 100%;
+  }
+  .Browse_topics {
+    background-color: #064ca7;
+    padding: 20px;
+    height: 103vh;
+    border-radius: 5px;
+    position: static;
+  }
+
+  .activities-grid {
+    background-color: #064ca7;
+    color: aliceblue;
+    padding: 20px;
+    border-radius: 5px;
+  }
+
+  .room_container {
+    background-color: #064ca7;
+    padding: 20px;
+    border-radius: 5px;
+    color: white;
+  }
+  .button{
+    color: white;
+    background-color: chocolate;
+    padding: 5px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-bottom: 15px;
+  }
+  a {
+    color: white;
+  }
+  .x {
+    /* padding: 4em; */
+    height: 110vh;
+    overflow-y: scroll;
+  }
+  .topic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+/*home style end*/
+
+/*room style end*/
+    .room-container{
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        gap: 20px;
+    }
+    .participants {
+        background-color: #064ca7;
+        color: white;
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    .comment-wrapper {
+        background-color: #064ca7;
+        color: white;
+        padding: 10px 10px;
+    }
+    .comment-input {
+        width: 100%;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    .input {
+        padding: 10px 5px;
+        width: 95%;
+        border-color: tomato;
+    }
+    .button {
+        text-decoration: 'none';
+        background: tomato;
+        color: aliceblue;
+        padding: 5px 15px;
+    }
+    /*.button_room {
+        text-decoration: 'none';
+        background: tomato;
+        color: aliceblue;
+    }*/
+    .color {
+        color: tomato;
+    }
+
+    .each_room{
+        margin-top: 40px;
+        display: flex;
+        align-items: center;
+        gap: 20px
+    }
+    
+    .count {
+      background-color: antiquewhite;
+      padding: 0px 2px;
+    }
+
+    .count_all {
+      background-color: chocolate;
+      padding: 0px 4px;
+      color: white;
+    }
+
+    .host_space {
+      display: flex;
+      gap: 10px;
+    }
+
+    .content_space {
+      display: flex;
+      justify-content: space-between;
+      align-self: center;
+    }
+
+    .button_space {
+      display: flex;
+      flex-direction: row;
+      align-items:center;
+      justify-content: end;
+      gap: 20px;
+    }
+/*end room style end*/
+
+/*profile style*/
+    .profile-container{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    gap: 30px
+}
+
+  .Browse_topics {
+    background-color: #064ca7;
+    padding: 20px;
+    height: 103vh;
+    border-radius: 5px;
+    position: static;
+  }
+
+  .activities-grid {
+    background-color: #064ca7;
+    color: aliceblue;
+    padding: 20px;
+    border-radius: 5px;
+  }
+
+  .room_container {
+    background-color: #064ca7;
+    padding: 20px;
+    border-radius: 5px;
+    color: white;
+  }
+
+  .button{
+    color: white;
+    background-color: chocolate;
+    padding: 5px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-bottom: 15px;
+  }
+
+  .reg_button {
+    background-color: chocolate;
+    color: azure;
+    padding: 5px 30px;
+    border-radius: 40px;
+  } 
+
+
+  a {
+    text-decoration: none;
+    color: white;
+  }
+
+  .x {
+    /* padding: 4em; */
+    height: 110vh;
+    overflow-y: scroll;
+  }
+
+  .topic {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .room_container {
+    background-color: #064ca7;
+    padding: 20px;
+    border-radius: 5px;
+    color: white;
+  }
+
+  .profile-style{
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 30px;
+  }
+
+/*end profile style */
+
+/* Navbar */
+
+
+.nav {
+background-color: rgb(244, 237, 230);
+width: 100%;
+height: 70px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding-left: 40px;
+padding-right: 40px;
+
+
+}
+
+.nav_part {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_second_part {
+   display: flex;
+   align-items: center;
+   gap: 60px;
+}
+
+.nav_profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/* end Navbar */
+
+/* Create Room */
+.create-room-container {
+    height: 70vh;
+    width: 35%;
+    margin: auto;
+    background-color: #064ca7;
+    margin-top: 40px;
+}
+
+.create-room-header {
+  width: 100%;
+  padding: 10px;
+  background-color: rgb(244, 237, 230);
+  display: flex;
+  justify-content: space-between;
+  color: black;
+}
+
+.create-room-headersss {
+  width: 100%;
+  padding: 10px;
+  background-color: rgb(244, 237, 230);
+  display: flex;
+  justify-content: center;
+  color: chocolate;
+  font-weight: bold;
+}
+
+.back-button-login {
+  text-decoration: none;
+    color: chocolate;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.back-button {
+  text-decoration: none;
+  color: black;
+}
+
+.back-button:hover{
+  color: chocolate;
+}
+
+.create-room-form{
+  padding-top: 20px;
+}
+
+.create-room-delete{
+  padding: 20px;
+
+}
+
+.delete_btn {
+  background-color: chocolate;
+  border: none;
+  border-radius: 10px;
+  padding: 5px 10px;
+  
+}
+
+
+.form_field {
+  width: 100%;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  padding-left: 30px;
+  padding-right: 30px;
+  gap: 10px;
+
+}
+
+.submit-button {
+  background-color: chocolate;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  margin: auto;
+
+}
+
+.login_button {
+  background-color: chocolate;
+  color: white;
+  padding: 10px 35px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  margin-left: 30px;
+}
+
+.submit-button:hover {
+  background-color: darkorange;
+}
+
+.register-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+
+}
+
+.red_text {
+  color: coral;
+  padding-top: 0;
+  margin-top: 10px;
+}

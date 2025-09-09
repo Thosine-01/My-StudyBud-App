@@ -1,0 +1,39 @@
+{% extends 'main.html' %} {% block content %}
+
+<style>
+  body {
+    
+  }
+</style>
+
+<div class="home_grid">
+   {% include 'base/topics_components.html' %}
+  <div>
+    <div class="x">
+      <div class="room_container">
+        <h1 style="font-size: 25px">Welcome to StudyBud</h1>
+        <h5>{{ room_count }} Rooms Available</h5>
+
+        <h1
+          style="
+            background-color: white;
+            display: inline-flex;
+            padding: 10px 15px 10px 15px;
+            border-radius: 5px;
+          "
+        >
+          <a href="{% url 'create-room' %}" style="color: black;">Create Room</a>
+        </h1>
+        <hr />
+
+       {% include 'base/room_component.html' %}
+      </div>
+    </div>
+  </div>
+
+  <div class="x">
+      {% include  'base/activity_component.html' %}
+  </div>
+
+</div>
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends 'main.html' %}
+
+{% block content %}
+<h1 style="font-size: 25px;">Welcome to StudyBud</h1>
+
+<div>
+    <div>
+        {% for room in rooms %}
+        <div>
+            <h3>{{room.id}}-- {{ room.name }}</h3>
+            <p>{{ room.description }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

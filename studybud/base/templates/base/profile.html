@@ -1,0 +1,23 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+<style>
+
+
+</style>
+<div class="profile-style"><h1>Welcome {{user}}</h1></div>
+
+
+<div class="profile-container">
+
+    <div class="">{% include 'base/topics_components.html' %}</div>
+    <div class="x">
+        <div class="room_container">
+            {% include 'base/room_component.html' %}
+        </div>  
+    </div>
+    <div class="x">{% include 'base/activity_component.html' %}</div>
+
+</div>
+{% endblock %}

@@ -1,0 +1,56 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+<style>
+
+</style>
+
+<div class="room-container">
+ <div class="">
+    <div>
+        <h1>{{room.name}}</h1>
+        <p>{{ room.description }}</p>
+    </div>
+
+
+    <div class="comment-wrapper">
+        <h2>Conversation</h2>
+        <hr />
+        {% for message in room_messages %}
+        <div>
+            <small class="color">@{{message.user}} {{message.createdDate|timesince}} ago</small>
+            <p>{{message.body}}</p>
+            
+            {% if request.user == message.user %}
+            <div>
+                <h5><a href="{% url 'delete-message' message.id %}" class="button">Delete room</a></h5>
+            </div>
+            {%endif%}
+        </div>
+        <hr/>
+        {% endfor %}
+    </div>
+
+    {% if request.user.is_authenticated %}
+    <div class="comment-input">
+        <form action="" method="POST">
+            {% csrf_token %}
+            <input type="text" placeholder="Enter Your Comment" name="body" class="input"/>
+
+        </form>
+    </div>
+    {%endif%}
+ </div>
+ <div class="participants">
+    <h1>Participants</h1>
+    {% for participant in participants %}
+    <div>
+        <p>@{{participant}}</p>
+    </div>
+    {% endfor %}
+ </div>
+
+</div>
+
+{% endblock %}

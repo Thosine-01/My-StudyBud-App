@@ -1,0 +1,68 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+
+
+<div class="create-room-container">
+    <div>
+        <div class="create-room-headersss">
+            <a href="{% url 'home' %}" class="back-button-login">Login</a>
+        </div>
+{% if page == 'login' %}
+    <div>
+        <form method="POST" action="" class="create-room-form">
+            {% csrf_token %}
+            <!---This is my passing the form from the python form template. but in here I am passing forms as paragraphs-->
+            <div class="form_field">
+                <label>User Name</label>
+                <input type="text" name="username" placeholder="Enter your username" required class="input-field">
+            </div>
+
+            <div class="form_field">
+                <label>Password</label>
+                <input type="password" name="password" placeholder="Enter your password" required class="input-field">
+            </div>
+
+            <div class="">
+            <input type="submit" placeholder="Submit" value="Login" required class="login_button">
+            </div>
+
+        </form>
+
+        <div class="register-container">
+            <p style="padding: 0; margin: 0; color: white;">Have'nt Registerd yet?</p>
+            <a class="red_text" href="{% url 'register' %}">Register</a>
+        </div>
+
+    </div>
+{% else %}
+    <div>
+        <form method="POST" action="" class="create-room-form">
+            {% csrf_token %}
+            <!---This is my passing the form from the python form template. but in here I am passing forms as paragraphs-->
+
+            {% for field in form %}
+            <div class="form_field">
+                <label>{{ field.label }}</label>
+                {{field}}
+            </div>
+            {% endfor %}
+
+            <div class="">
+            <input type="submit" placeholder="Submit" value="Register" required class="login_button">
+            </div>
+
+        </form>
+
+        <div class="register-container">
+            <p style="padding: 0; margin: 0; color: white;">Have already signUp?</p>
+            <a class="red_text" href="{% url 'login' %}">Login</a>
+        </div>
+    </div>
+    </div>
+    
+{%endif%}
+    </div>
+</div>
+{% endblock %}
